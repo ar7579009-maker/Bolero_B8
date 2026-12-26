@@ -1,17 +1,17 @@
-# HANDOVER: Scorpio (SCO)
+# HANDOVER: Bolero B8 (BOL)
 Last step: 000 · not set · repo setup · 2026-12-27
 
 ## For you
-- In a new chat with this repo connected, type: `ID-A, continue scorpio` (your label).
+- In a new chat with this repo connected, type: `ID-A, continue bolero-b8` (your label).
 - Push any manual edits, or the AI won't see them.
 
 ## For the AI (read first)
 You are continuing a Blender vehicle build and have no memory of earlier chats.
 1. Read this whole file, then do only **Next task**. Don't rebuild finished parts.
-2. Files live in this repo: `blend/`, `patches/`, `previews/`, `references/`, `exports/`. One commit per step, tagged `SCO-N`; steps under review stay on branch `step/N` until approved.
+2. Files live in this repo: `blend/`, `patches/`, `previews/`, `references/`, `exports/`. One commit per step, tagged `BOL-N`; steps under review stay on branch `step/N` until approved.
    If you lack the last approved `.blend`, ask for it. If the account label is missing, ask.
 3. One step per turn. Deliver files before explaining. Wait for `APPROVE <version>`.
-4. Deliver `SCO_N.blend`, `SCO_N_patch.py` and this file, updated (edit, don't rewrite).
+4. Deliver `BOL_N.blend`, `BOL_N_patch.py` and this file, updated (edit, don't rewrite).
 5. The patch checks it is on the approved version, backs up what it changes, saves as the next number and never overwrites. A rejected 004 is redone as 004b from 003.
 6. Quads, no n-gons; triangles only where flat or hidden. Modifiers stay live.
 7. Don't change "Locked" or approved parts unless the user reopens them.
